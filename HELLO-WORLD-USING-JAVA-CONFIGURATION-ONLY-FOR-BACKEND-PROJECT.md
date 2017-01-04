@@ -1,5 +1,5 @@
 # Hello World using Java configuration. 
----
+
  1 - Create the maven webapp project.
 
  2 - Delete the web.xml file.
