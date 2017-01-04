@@ -1,6 +1,6 @@
 # Installing ojdbc6.jar inside the local maven repository. 
 
-1 - Install the ojdbc6.jar from the given link -  [Oracle JAR](http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html)
+1 - Download the ojdbc6.jar from the given link -  [Oracle JAR](http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html)
 
 2 - Download maven from the given link - [Maven Download](https://maven.apache.org/download.cgi)
 
