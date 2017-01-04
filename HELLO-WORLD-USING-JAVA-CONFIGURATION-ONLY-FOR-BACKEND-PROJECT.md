@@ -71,18 +71,19 @@ Add the following dependency
 
 Error
 ---
-	Java compiler level does not match the version of the installed Java project facet.	
+Java compiler level does not match the version of the installed Java project facet.	
 	
 Solution
 ---
-	Right Click on Project -> Properties -> Project Facets -> Uncheck Dynamic Web Module and make sure the java version is 1.8
+Right Click on Project -> Properties -> Project Facets -> Uncheck Dynamic Web Module and make sure the java version is 1.8
 
  6 - Inside the `main` directory create another directory with the name `java`
 
  7 - Create the initializer and config package using the convention of groupid.artifactid.XXX by right clicking of src/main/java
 	
-	net.kzn.collaborationbackend.initializer
-	net.kzn.collaborationbackend.config
+net.kzn.collaborationbackend.initializer
+
+net.kzn.collaborationbackend.config
 	
  8 - Create the MVCWebApplicationInitializer class inside the initializer package with the following definition
 ```Java
