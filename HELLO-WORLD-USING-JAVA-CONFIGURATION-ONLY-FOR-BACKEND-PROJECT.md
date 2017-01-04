@@ -163,4 +163,3 @@ net.kzn.collaborationbackend.config
 	}
 ```
  12 - Deploy the application on your favorite container that could be Tomcat, Jetty, Glassfish etc. Run your application on the server.
-
