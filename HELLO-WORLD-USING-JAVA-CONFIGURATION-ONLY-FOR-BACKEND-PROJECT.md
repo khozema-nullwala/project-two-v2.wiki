@@ -1,7 +1,9 @@
-# Steps to first get the app up and running and displaying `Hello World using Java configuration`. 
+# Hello World using Java configuration. 
 ---
-1. Create the maven webapp project.
-2. Delete the web.xml file.
+ 1 - Create the maven webapp project.
+
+ 2 - Delete the web.xml file.
+
 Error:
 --- 
 web.xml is missing and <failOnMissingWebXml> is set to true	pom.xml	
@@ -20,6 +22,7 @@ Update the pom.xml file and add the following in the <build> element:
 		</plugin>
 	</plugins>
 ```
+
 Error:
 ---
 The superclass "javax.servlet.http.HttpServlet" was not found on the Java Build Path
@@ -35,7 +38,7 @@ Add the following dependency
 		<scope>provided</scope>
 	</dependency>
 ```
-3. Add the spring-webmvc dependency in the project.
+ 3 - Add the spring-webmvc dependency in the project.
 
 * Just above the dependencies element add the properties element
 ```XML
@@ -51,7 +54,7 @@ Add the following dependency
 		<version>${spring.version}</version>		
 	</dependency>
 ```
-4. Update the pom.xml file to work with the latest version of Java
+ 4 - Update the pom.xml file to work with the latest version of Java
 ```XML
 	<plugin>
 		<artifactId>maven-compiler-plugin</artifactId>
@@ -62,29 +65,28 @@ Add the following dependency
 		</configuration>
 	</plugin>
 ```
-	Now right click on the project select Maven -> Update the project
+ Now right click on the project select Maven -> Update the project
 
-5. Change the project facet for the following error:
-	Error
-	---
+ 5 - Change the project facet for the following error:
+
+Error
+---
 	Java compiler level does not match the version of the installed Java project facet.	
-	Solution
-	---
+	
+Solution
+---
 	Right Click on Project -> Properties -> Project Facets -> Uncheck Dynamic Web Module and make sure the java version is 1.8
 
-6. Inside the `main` directory create another directory with the name `java`
+ 6 - Inside the `main` directory create another directory with the name `java`
 
-7. Create the initializer and config package using the convention of groupid.artifactid.XXX by right clicking of src/main/java
+ 7 - Create the initializer and config package using the convention of groupid.artifactid.XXX by right clicking of src/main/java
 	
 	net.kzn.collaborationbackend.initializer
 	net.kzn.collaborationbackend.config
 	
-8. Create the MVCWebApplicationInitializer class inside the initializer package with the following definition
+ 8 - Create the MVCWebApplicationInitializer class inside the initializer package with the following definition
 ```Java
 	import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
-
-	import net.kzn.collaborationbackend.config.MvcConfig;
-
 	public class MvcWebApplicationInitializer extends AbstractAnnotationConfigDispatcherServletInitializer {
 
 		@Override
@@ -104,7 +106,7 @@ Add the following dependency
 
 	}
 ```
-9. Now create the MvcConfig class inside the config package with the following class definition.
+ 9 - Now create the MvcConfig class inside the config package with the following class definition.
 ```Java
 	import org.springframework.context.annotation.Bean;
 	import org.springframework.context.annotation.ComponentScan;
@@ -145,7 +147,7 @@ Add the following dependency
 ```
 10. Create a folder inside WEB-INF with the name as `views` and copy the index.jsp file inside the views directory.
 
-11. We will create a test controller only to serve and check that the url mapping are mapped properly to the handler method. For this create another package with groupid.artifactid.controller.
+ 11 - We will create a test controller only to serve and check that the url mapping are mapped properly to the handler method. For this create another package with groupid.artifactid.controller.
 ```Java
 	import org.springframework.stereotype.Controller;
 	import org.springframework.web.bind.annotation.RequestMapping;
@@ -159,5 +161,5 @@ Add the following dependency
 		}
 	}
 ```
-12. Deploy the application on your favorite container that could be Tomcat, Jetty, Glassfish etc. Run your application on the server.
+ 12 - Deploy the application on your favorite container that could be Tomcat, Jetty, Glassfish etc. Run your application on the server.
 
