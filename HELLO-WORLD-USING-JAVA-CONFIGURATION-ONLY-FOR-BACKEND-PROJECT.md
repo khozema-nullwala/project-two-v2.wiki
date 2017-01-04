@@ -145,7 +145,7 @@ Solution
 		 }	
 	}
 ```
-10. Create a folder inside WEB-INF with the name as `views` and copy the index.jsp file inside the views directory.
+ 10 - Create a folder inside WEB-INF with the name as `views` and copy the `index.jsp` file inside the views directory.
 
  11 - We will create a test controller only to serve and check that the url mapping are mapped properly to the handler method. For this create another package with groupid.artifactid.controller.
 ```Java
