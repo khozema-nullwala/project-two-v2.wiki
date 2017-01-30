@@ -144,7 +144,7 @@ public class EmailService {
 	}
 }
 ```
-5 - If you are going to use the gmail account make sure to Turn On the less secure apps setting from the following link (https://www.google.com/settings/security/lesssecureapps)[LESS SECURE APPS]
+5 - If you are going to use the gmail account make sure to Turn On the less secure apps setting from the following link [LESS SECURE APPS](https://www.google.com/settings/security/lesssecureapps)
 
 Screen shot for the same for reference
 ![LESS SECURE APPS](https://github.com/khozema-nullwala/project-two-v2/blob/master/screenshots/lesssecureapps.png)
